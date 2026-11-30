@@ -5,3 +5,4 @@ _site/
 .idea/
 CLAUDE.md
 _claude_context/
+Gemfile.lock
